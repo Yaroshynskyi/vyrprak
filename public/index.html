@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Список завдань</h1>
+        
+        <div class="input-group">
+            <textarea id="taskInput" placeholder="Що потрібно зробити? (Ctrl + Enter для швидкого додавання)" rows="2"></textarea>
+            <div class="input-controls">
+            <div class="date-wrapper">
+                <label for="taskDeadline">Дедлайн (необов'язково): </label>
+                <input type="date" id="taskDeadline" title="Оберіть дедлайн (необов'язково)">
+            </div>
+            <button id="addBtn">Додати</button>
+        </div>
+        </div>
+        <ul id="taskList"></ul>
+    </div>
+
+    <div id="customModal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h3 id="modalTitle">Повідомлення</h3>
+            <p id="modalMessage" class="hidden"></p>
+            <textarea id="modalInput" class="hidden" rows="3"></textarea>
+            <div class="modal-actions">
+                <button id="modalOkBtn" class="confirm-btn">ОК</button>
+                <button id="modalCancelBtn" class="cancel-btn hidden">Скасувати</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
